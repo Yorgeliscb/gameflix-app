@@ -35,6 +35,7 @@ public class JwtService {
         JwtClaimsSet claims = JwtClaimsSet.builder()
                 .issuer(issuer)
                 .subject(user.getId().toString())
+                .claim("ver", user.getTokenVersion())
                 .issuedAt(now)
                 .expiresAt(now.plus(Duration.ofMinutes(expirationMinutes)))
                 .build();

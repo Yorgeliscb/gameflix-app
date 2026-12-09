@@ -14,9 +14,32 @@ import org.springframework.web.server.ResponseStatusException;
 @RequestMapping("/api/users")
 public class UserController {
     private final UserRepository users;
+    private final com.example.gameflixproject.service.AccountService accounts;
 
-    public UserController(UserRepository users) {
+    public UserController(UserRepository users, com.example.gameflixproject.service.AccountService accounts) {
         this.users = users;
+        this.accounts = accounts;
+    }
+
+    @org.springframework.web.bind.annotation.PutMapping("/me")
+    public UserResponse update(@AuthenticationPrincipal Jwt jwt,
+            @jakarta.validation.Valid @org.springframework.web.bind.annotation.RequestBody
+            com.example.gameflixproject.dto.UpdateAccountRequest request) {
+        return accounts.update(Long.parseLong(jwt.getSubject()), request);
+    }
+
+    @org.springframework.web.bind.annotation.PostMapping("/me/password")
+    @org.springframework.web.bind.annotation.ResponseStatus(HttpStatus.NO_CONTENT)
+    public void changePassword(@AuthenticationPrincipal Jwt jwt,
+            @jakarta.validation.Valid @org.springframework.web.bind.annotation.RequestBody
+            com.example.gameflixproject.dto.ChangePasswordRequest request) {
+        accounts.changePassword(Long.parseLong(jwt.getSubject()), request);
+    }
+
+    @org.springframework.web.bind.annotation.PostMapping("/me/logout")
+    @org.springframework.web.bind.annotation.ResponseStatus(HttpStatus.NO_CONTENT)
+    public void logout(@AuthenticationPrincipal Jwt jwt) {
+        accounts.logout(Long.parseLong(jwt.getSubject()));
     }
 
     @GetMapping("/me")

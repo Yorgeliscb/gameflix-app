@@ -40,13 +40,15 @@ public class JwtConfig {
     @Bean
     public JwtDecoder jwtDecoder(
             SecretKey jwtSigningKey,
+            com.example.gameflixproject.repository.UserRepository users,
             @Value("${app.jwt.issuer:gameflix-api}") String issuer) {
         NimbusJwtDecoder decoder = NimbusJwtDecoder
                 .withSecretKey(jwtSigningKey)
                 .macAlgorithm(MacAlgorithm.HS256)
                 .build();
         // Validates the signature in Nimbus; Spring validators check exp/nbf and iss.
-        decoder.setJwtValidator(JwtValidators.createDefaultWithIssuer(issuer));
+        decoder.setJwtValidator(new org.springframework.security.oauth2.core.DelegatingOAuth2TokenValidator<>(
+                JwtValidators.createDefaultWithIssuer(issuer), new AccountTokenValidator(users)));
         return decoder;
     }
 }

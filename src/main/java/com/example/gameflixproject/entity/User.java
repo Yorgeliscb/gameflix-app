@@ -29,6 +29,13 @@ public class User {
 
     public User() {}
 
+    // Incremented on logout/password change to invalidate previously issued JWTs.
+    @Column(nullable = false, columnDefinition = "integer default 0")
+    private int tokenVersion;
+
+    public int getTokenVersion() { return tokenVersion; }
+    public void setTokenVersion(int tokenVersion) { this.tokenVersion = tokenVersion; }
+
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
     public String getEmail() { return email; }
