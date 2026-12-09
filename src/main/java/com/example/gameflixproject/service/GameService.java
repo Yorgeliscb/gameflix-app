@@ -20,7 +20,7 @@ public class GameService {
         if (page < 0 || page > 10000 || search == null || search.length() > 150 || (genreId != null && genreId < 1)) {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Invalid catalog filters");
         }
-        var result = games.search(search.trim(), genreId, PageRequest.of(page, 12, Sort.by("title").ascending().and(Sort.by("id"))));
+        var result = games.search(search.trim(), genreId, PageRequest.of(page, 12));
         return new CatalogResponse(result.getContent().stream().map(GameResponse::from).toList(),
                 result.getTotalElements(), result.getTotalPages(), result.getNumber());
     }

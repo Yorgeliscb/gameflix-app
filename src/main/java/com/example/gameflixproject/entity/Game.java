@@ -24,6 +24,8 @@ public class Game {
     private LocalDate releaseDate;
     @Column(nullable = false, length = 255)
     private String coverPath;
+    @Column(length = 512)
+    private String storeUrl;
     @ManyToMany
     @JoinTable(name = "game_genres", joinColumns = @JoinColumn(name = "game_id"),
             inverseJoinColumns = @JoinColumn(name = "genre_id"),
@@ -47,6 +49,8 @@ public class Game {
     public void setReleaseDate(LocalDate releaseDate) { this.releaseDate = releaseDate; }
     public String getCoverPath() { return coverPath; }
     public void setCoverPath(String coverPath) { this.coverPath = coverPath; }
+    public String getStoreUrl() { return storeUrl; }
+    public void setStoreUrl(String storeUrl) { this.storeUrl = storeUrl; }
     public Set<Genre> getGenres() { return genres; }
     public void setGenres(Set<Genre> genres) { this.genres = genres; }
 }

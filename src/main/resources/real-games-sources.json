@@ -1,0 +1,194 @@
+{
+  "retrievedOn": "2026-12-08",
+  "notes": "Descriptions are original summaries. Artwork and trademarks belong to their respective publishers. Listing does not grant game access. Platform lists for Steam entries reflect the Steam version; release dates use the listed basis.",
+  "games": [
+    {
+      "slug": "monster-hunter-world",
+      "title": "Monster Hunter: World",
+      "developer": "CAPCOM Co., Ltd.",
+      "releaseDate": "2018-08-08",
+      "platforms": "Windows",
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "description": "Track enormous creatures, craft equipment from your hunts, and explore a living ecosystem alone or with fellow hunters.",
+      "storeUrl": "https://store.steampowered.com/app/582010/",
+      "releaseBasis": "Steam listing release date",
+      "coverPath": "/images/games/monster-hunter-world.jpg",
+      "imageSource": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/library_600x900.jpg",
+      "imageType": "image/jpeg"
+    },
+    {
+      "slug": "hades",
+      "title": "Hades",
+      "developer": "Supergiant Games",
+      "releaseDate": "2020-09-17",
+      "platforms": "Windows, macOS",
+      "genres": [
+        "Action",
+        "Indie",
+        "RPG"
+      ],
+      "description": "Battle out of the Underworld as Zagreus, combining divine abilities with fast combat and a story that unfolds across repeated escapes.",
+      "storeUrl": "https://store.steampowered.com/app/1145360/",
+      "releaseBasis": "Steam listing release date",
+      "coverPath": "/images/games/hades.jpg",
+      "imageSource": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/library_600x900.jpg",
+      "imageType": "image/jpeg"
+    },
+    {
+      "slug": "cuphead",
+      "title": "Cuphead",
+      "developer": "Studio MDHR Entertainment Inc.",
+      "releaseDate": "2017-09-29",
+      "platforms": "Windows, macOS",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "description": "Take on imaginative bosses in a hand-drawn run-and-gun adventure inspired by classic animation, with solo and local cooperative play.",
+      "storeUrl": "https://store.steampowered.com/app/268910/",
+      "releaseBasis": "Steam listing release date",
+      "coverPath": "/images/games/cuphead.jpg",
+      "imageSource": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/library_600x900.jpg",
+      "imageType": "image/jpeg"
+    },
+    {
+      "slug": "the-witcher-3",
+      "title": "The Witcher 3: Wild Hunt",
+      "developer": "CD PROJEKT RED",
+      "releaseDate": "2015-05-18",
+      "platforms": "Windows",
+      "genres": [
+        "RPG"
+      ],
+      "description": "Follow Geralt of Rivia through a vast fantasy world, investigating monsters and making choices while searching for Ciri.",
+      "storeUrl": "https://store.steampowered.com/app/292030/",
+      "releaseBasis": "Steam listing release date",
+      "coverPath": "/images/games/the-witcher-3.jpg",
+      "imageSource": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/library_600x900.jpg",
+      "imageType": "image/jpeg"
+    },
+    {
+      "slug": "terraria",
+      "title": "Terraria",
+      "developer": "Re-Logic",
+      "releaseDate": "2011-05-16",
+      "platforms": "Windows, macOS, Linux",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "description": "Explore a procedurally generated world, gather materials, construct a base, and challenge enemies above and below ground.",
+      "storeUrl": "https://store.steampowered.com/app/105600/",
+      "releaseBasis": "Steam listing release date",
+      "coverPath": "/images/games/terraria.jpg",
+      "imageSource": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/library_600x900.jpg",
+      "imageType": "image/jpeg"
+    },
+    {
+      "slug": "overwatch",
+      "title": "Overwatch",
+      "developer": "Blizzard Entertainment, Inc.",
+      "releaseDate": "2023-08-10",
+      "platforms": "Windows",
+      "genres": [
+        "Action",
+        "Shooter"
+      ],
+      "description": "Choose a hero with distinct abilities and work with your team to contest objectives in competitive multiplayer battles.",
+      "storeUrl": "https://store.steampowered.com/app/2357570/",
+      "releaseBasis": "Steam listing release date",
+      "coverPath": "/images/games/overwatch.jpg",
+      "imageSource": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/library_600x900.jpg",
+      "imageType": "image/jpeg"
+    },
+    {
+      "slug": "fortnite",
+      "title": "Fortnite",
+      "developer": "Epic Games",
+      "releaseDate": "2017-07-25",
+      "platforms": "Windows, PlayStation, Xbox, Nintendo Switch, Mobile",
+      "genres": [
+        "Action",
+        "Shooter"
+      ],
+      "description": "Drop into Battle Royale and discover a collection of competitive, cooperative, and creator-made experiences with friends.",
+      "storeUrl": "https://store.epicgames.com/en-US/p/fortnite",
+      "releaseBasis": "Original early-access release",
+      "coverPath": "/images/games/fortnite.jpg",
+      "imageSource": "https://cdn2.unrealengine.com/en-fn-og-42-10-c1sx-egs-launcher-blade-1200x1600-1200x1600-6e74a083a5cd.jpg",
+      "imageType": "image/jpeg"
+    },
+    {
+      "slug": "call-of-duty-black-ops-6",
+      "title": "Call of Duty: Black Ops 6",
+      "developer": "Treyarch, Raven Software",
+      "releaseDate": "2024-10-25",
+      "platforms": "Windows, PlayStation 4/5, Xbox One/Series X|S",
+      "genres": [
+        "Action",
+        "Shooter"
+      ],
+      "description": "Experience a spy-thriller campaign, competitive multiplayer, and cooperative round-based Zombies in this Call of Duty entry.",
+      "storeUrl": "https://www.callofduty.com/blackops6",
+      "releaseBasis": "Worldwide launch",
+      "coverPath": "/images/games/call-of-duty-black-ops-6.webp",
+      "imageSource": "https://www.callofduty.com/content/dam/atvi/callofduty/cod-touchui/store/games/bo6/Store_BO6PDP_Hero.webp",
+      "imageType": "image/webp"
+    },
+    {
+      "slug": "mario-kart-8-deluxe",
+      "title": "Mario Kart 8 Deluxe",
+      "developer": "Nintendo",
+      "releaseDate": "2017-04-28",
+      "platforms": "Nintendo Switch",
+      "genres": [
+        "Racing"
+      ],
+      "description": "Race familiar Nintendo characters across colorful courses, using items and shortcuts in local and online multiplayer races.",
+      "storeUrl": "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-switch/",
+      "releaseBasis": "Nintendo Switch release",
+      "coverPath": "/images/games/mario-kart-8-deluxe.jpg",
+      "imageSource": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000000153/de697f487a36d802dd9a5ff0341f717c8486221f2f1219b675af37aca63bc453",
+      "imageType": "image/jpeg"
+    },
+    {
+      "slug": "zelda-tears-of-the-kingdom",
+      "title": "The Legend of Zelda: Tears of the Kingdom",
+      "developer": "Nintendo",
+      "releaseDate": "2023-05-12",
+      "platforms": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "description": "Explore Hyrule and its sky islands, combining creative abilities with exploration, puzzles, and combat in an open-ended adventure.",
+      "storeUrl": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-switch/",
+      "releaseBasis": "Nintendo Switch release",
+      "coverPath": "/images/games/zelda-tears-of-the-kingdom.jpg",
+      "imageSource": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000063714/fb30eab428df3fc993b41c76e20f72e4d76d49734d17d31996b5ab61c414b117",
+      "imageType": "image/jpeg"
+    },
+    {
+      "slug": "minecraft",
+      "title": "Minecraft",
+      "developer": "Mojang Studios",
+      "releaseDate": "2011-11-18",
+      "platforms": "Windows, macOS, Linux, PlayStation, Xbox, Nintendo Switch, Mobile",
+      "genres": [
+        "Adventure",
+        "Simulation"
+      ],
+      "description": "Build with blocks, explore generated worlds, and gather resources in survival or creative play, alone or with friends.",
+      "storeUrl": "https://www.minecraft.net/en-us/about-minecraft",
+      "releaseBasis": "Java Edition 1.0 full release",
+      "coverPath": "/images/games/minecraft.jpg",
+      "imageSource": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/About-Minecraft_Featured-Image-0_570x321.jpg",
+      "imageType": "image/jpeg"
+    }
+  ]
+}

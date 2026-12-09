@@ -86,3 +86,32 @@ creation, profile selection, all 12 cover images, title search, the RPG filter,
 game details, empty results, mobile layout, and unauthorized route rejection.
 The temporary account and profile were removed after the test. The 12 demo games
 remain persisted. MySQL currently contains 9 genres and 22 game/genre links.
+
+## Real games added
+
+The catalog now includes 11 requested real-game listings alongside the 12 original
+fictional demos (23 total). The real titles are Monster Hunter: World, Fortnite,
+Call of Duty: Black Ops 6, Mario Kart 8 Deluxe, Hades, Cuphead, The Legend of Zelda:
+Tears of the Kingdom, The Witcher 3: Wild Hunt, Minecraft, Terraria, and Overwatch.
+The real listings appear first, followed by clearly labeled demos. Results remain
+paginated at 12 per page. Real-game details include an official external store link.
+
+RealGameSeeder reads real-games.tsv and inserts missing slugs without overwriting
+existing records. It works with an already-populated database and runs after the
+demo initializer. Restarting does not duplicate titles. Game now has nullable
+store_url; existing demo rows remain null. A null store URL identifies a demo in
+the response. Both seeders respect app.catalog.seed-enabled=false.
+
+Cover files were retrieved from the games' official Steam, Epic, Nintendo,
+Minecraft, and Call of Duty listings. They are bundled locally, with a record of
+the exact source URLs in src/main/resources/real-games-sources.json. Descriptions
+are original summaries, not copied store descriptions. Cover art and trademarks
+belong to their respective publishers. Listing a game does not grant a license,
+subscription entitlement, download, or play access. Steam platform/release data
+refer to the Steam version; other dates identify the edition described in the
+source manifest. The catalog is a snapshot, not a live metadata feed.
+
+32 service/API/seeder tests pass, including a test that runs the real-game importer
+twice and checks there are only 11 inserts. The MySQL integration test passed
+with the new store_url schema and real-first ordering. Browser checks verified
+all 11 cover files, store links, real/demo labeling, pagination, search, and mobile.
