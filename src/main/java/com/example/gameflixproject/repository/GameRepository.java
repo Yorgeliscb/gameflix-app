@@ -13,7 +13,7 @@ public interface GameRepository extends JpaRepository<Game, Long> {
             and (:genreId is null or exists
               (select genre.id from Game other join other.genres genre
                where other.id = g.id and genre.id = :genreId))
-            order by case when g.storeUrl is null then 1 else 0 end, g.title, g.id
+            order by g.title, g.id
             """)
     Page<Game> search(@Param("search") String search, @Param("genreId") Long genreId, Pageable pageable);
 }
