@@ -29,6 +29,12 @@ public class User {
 
     public User() {}
 
+    @Column(nullable = false, length = 5, columnDefinition = "varchar(5) default 'light'")
+    private String theme = "light";
+
+    public String getTheme() { return theme; }
+    public void setTheme(String theme) { this.theme = theme; }
+
     // Incremented on logout/password change to invalidate previously issued JWTs.
     @Column(nullable = false, columnDefinition = "integer default 0")
     private int tokenVersion;

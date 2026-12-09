@@ -129,6 +129,23 @@ class AccountApiTest {
     }
 
     @Test
+    void theme_ShouldRequireLoginValidateChoiceAndPersistPreference() throws Exception {
+        mvc.perform(put("/api/users/me/preferences").contentType("application/json")
+                .content("{\"theme\":\"dark\"}")).andExpect(status().isUnauthorized());
+        mvc.perform(put("/api/users/me/preferences").header("Authorization", "Bearer " + token)
+                .contentType("application/json").content("{\"theme\":\"blue\"}"))
+                .andExpect(status().isBadRequest());
+        mvc.perform(put("/api/users/me/preferences").header("Authorization", "Bearer " + token)
+                .contentType("application/json").content("{}"))
+                .andExpect(status().isBadRequest());
+        mvc.perform(put("/api/users/me/preferences").header("Authorization", "Bearer " + token)
+                .contentType("application/json").content("{\"theme\":\"dark\"}"))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.theme").value("dark"));
+        mvc.perform(get("/api/users/me").header("Authorization", "Bearer " + token))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.theme").value("dark"));
+    }
+
+    @Test
     void account_ShouldRequireAuthentication() throws Exception {
         mvc.perform(get("/api/users/me")).andExpect(status().isUnauthorized());
         mvc.perform(put("/api/users/me").contentType("application/json")

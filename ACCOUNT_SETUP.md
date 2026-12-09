@@ -69,3 +69,24 @@ Run all implemented service/API tests with:
 22 tests pass. Browser checks with mocked APIs cover first-time and returning
 login, creating multiple profiles, avatar choice, edit, select, switch, remove,
 and mobile layout.
+
+## Light and dark appearance
+
+The bottom-right appearance button switches the entire app between cream/gold
+light mode and warm charcoal/gold dark mode. The game-details dialog has a second
+synchronized button while the rest of the page is inert. No page reload is needed.
+The browser remembers the last choice in localStorage under gameflix.theme and
+applies it before rendering. Storage being unavailable does not prevent toggling.
+
+Signed-in changes are saved to the account through PUT /api/users/me/preferences
+with {"theme":"light"} or {"theme":"dark"}. The current account response includes
+its theme; login restores it even in a different browser. The users table has a
+theme VARCHAR(5) NOT NULL DEFAULT 'light' column, added by ddl-auto=update.
+Changing the appearance does not modify account names/passwords or revoke JWTs.
+If saving fails, the browser restores the previous appearance and displays a
+retry message. Toggle buttons disable while saving to avoid concurrent updates.
+
+35 backend tests pass, including preference authentication/validation and saving.
+Browser checks cover both themes across login, registration, profiles, catalog,
+details, and account settings, reload persistence, login restoration, error
+rollback, and mobile layout.

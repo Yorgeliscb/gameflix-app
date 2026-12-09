@@ -28,6 +28,13 @@ public class UserController {
         return accounts.update(Long.parseLong(jwt.getSubject()), request);
     }
 
+    @org.springframework.web.bind.annotation.PutMapping("/me/preferences")
+    public UserResponse preferences(@AuthenticationPrincipal Jwt jwt,
+            @jakarta.validation.Valid @org.springframework.web.bind.annotation.RequestBody
+            com.example.gameflixproject.dto.ThemeRequest request) {
+        return accounts.updateTheme(Long.parseLong(jwt.getSubject()), request);
+    }
+
     @org.springframework.web.bind.annotation.PostMapping("/me/password")
     @org.springframework.web.bind.annotation.ResponseStatus(HttpStatus.NO_CONTENT)
     public void changePassword(@AuthenticationPrincipal Jwt jwt,

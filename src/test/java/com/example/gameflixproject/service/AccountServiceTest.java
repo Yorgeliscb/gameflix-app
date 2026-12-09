@@ -71,6 +71,16 @@ class AccountServiceTest {
     }
 
     @Test
+    void theme_ShouldPersistWithoutChangingNamesOrRevokingSession() {
+        user.setFirstName("Alex");
+        var response = accounts.updateTheme(1L, new ThemeRequest("dark"));
+        assertEquals("dark", response.theme());
+        assertEquals("Alex", response.firstName());
+        assertEquals(0, user.getTokenVersion());
+        verify(users).save(user);
+    }
+
+    @Test
     void logout_ShouldIncrementVersionAndSave() {
         accounts.logout(1L);
         assertEquals(1, user.getTokenVersion());

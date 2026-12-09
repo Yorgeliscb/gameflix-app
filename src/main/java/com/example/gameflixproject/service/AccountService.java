@@ -29,6 +29,13 @@ public class AccountService {
     }
 
     @Transactional
+    public UserResponse updateTheme(long id, ThemeRequest request) {
+        User user = load(id);
+        user.setTheme(request.theme());
+        return UserResponse.from(users.save(user));
+    }
+
+    @Transactional
     public void changePassword(long id, ChangePasswordRequest request) {
         User user = load(id);
         if (!passwords.matches(request.currentPassword(), user.getPassword())) {
